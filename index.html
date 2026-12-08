@@ -5,6 +5,43 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GoodService — Премиальный ремонт смартфонов и гаджетов | Ростов-на-Дону</title>
   <meta name="description" content="Сервисный центр GoodService в Ростове-на-Дону, ул. Ерёменко, 97/29: честный ремонт телефонов, ноутбуков и планшетов. Стоимость и срок согласуем до ремонта.">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-emblem.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="GoodService — Ремонт смартфонов и гаджетов | Ростов-на-Дону">
+  <meta property="og:description" content="Сервисный центр GoodService в Ростове-на-Дону, ул. Ерёменко, 97/29: честный ремонт телефонов, ноутбуков и планшетов. Стоимость и срок согласуем до ремонта.">
+  <meta property="og:image" content="assets/images/facade.webp">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "GoodService",
+    "telephone": "+7-961-301-02-22",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Ерёменко, 97/29",
+      "addressLocality": "Ростов-на-Дону",
+      "addressCountry": "RU"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday", "Sunday"],
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    ],
+    "sameAs": [
+      "https://yandex.ru/maps/org/gudservis/182772286323/",
+      "https://t.me/good_service161"
+    ]
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500..900&display=swap" media="print" onload="this.media='all'">
@@ -115,7 +152,7 @@
                    id="calcGlobalSearchInput" 
                    class="calc-global-search-input" 
                    value="" 
-                   placeholder="Например, айфон 13 или Samsung A52" aria-label="Модель устройства"
+                   placeholder="Например, iPhone 13" aria-label="Модель устройства"
                    aria-controls="calcLiveDropdown"
                    autocomplete="off" 
                    spellcheck="false">
@@ -137,12 +174,11 @@
 
           <!-- Пункт: Опишите проблему -->
           <div class="custom-problem-card" id="customProblemCard">
-            <div class="custom-problem-title">Опишите проблему</div>
             <div class="custom-problem-input-wrap">
               <input type="text" 
                      id="customProblemInput" 
                      class="custom-problem-input" 
-                     placeholder="Опишите проблему своими словами..." 
+                     placeholder="Опишите проблему" 
                      oninput="handleCustomProblemInput(this.value)"
                      aria-label="Опишите проблему" onfocus="selectCustomProblem()">
             </div>
@@ -187,7 +223,7 @@
   <!-- ==========================================================================
        SECTION 2: PROMOTIONS & DISCOUNTS (Скидки и Акции)
        ========================================================================== -->
-  <section class="promos-section" id="promos"><div class="container"><div class="section-headline-center"><p class="section-kicker">ПРОСТО И ПОНЯТНО</p><h2 class="section-title-large">Как проходит ремонт</h2></div><div class="promos-grid process-grid"><div class="promo-glass-card"><span class="process-number">01</span><h3 class="promo-card-title">Расскажите о проблеме</h3><p class="promo-card-desc">Выберите устройство и напишите мастеру. Стоимость диагностики уточним отдельно.</p></div><div class="promo-glass-card"><span class="process-number">02</span><h3 class="promo-card-title">Согласуем детали</h3><p class="promo-card-desc">Детали заказываем под ваш ремонт. Обсудим качество, стоимость и срок поставки.</p></div><div class="promo-glass-card"><span class="process-number">03</span><h3 class="promo-card-title">Выполним ремонт</h3><p class="promo-card-desc">После согласования стоимости и срока приступим к работе. Ускоренный заказ детали можно обсудить за дополнительную плату.</p></div></div></div></section>
+  <section class="promos-section" id="promos"><div class="container"><div class="section-headline-center"><h2 class="section-title-large">Как проходит ремонт</h2></div><div class="promos-grid process-grid"><div class="promo-glass-card"><span class="process-number">01</span><h3 class="promo-card-title">Расскажите о проблеме</h3><p class="promo-card-desc">Выберите устройство и напишите мастеру. Стоимость диагностики уточним отдельно.</p></div><div class="promo-glass-card"><span class="process-number">02</span><h3 class="promo-card-title">Согласуем детали</h3><p class="promo-card-desc">Детали заказываем под ваш ремонт. Обсудим качество, стоимость и срок поставки.</p></div><div class="promo-glass-card"><span class="process-number">03</span><h3 class="promo-card-title">Выполним ремонт</h3><p class="promo-card-desc">После согласования стоимости и срока приступим к работе. Ускоренный заказ детали можно обсудить за дополнительную плату.</p></div></div></div></section>
 
   <!-- ==========================================================================
        SECTION 3: MAP & WHERE TO FIND US (Карта, где нас найти)
@@ -195,7 +231,6 @@
   <section class="location-section" id="location">
     <div class="container">
       <div class="section-headline-center">
-        <span class="section-badge-pill">УДОБНОЕ РАСПОЛОЖЕНИЕ</span>
         <h2 class="section-title-large">Где нас найти</h2>
       </div>
 
@@ -204,14 +239,14 @@
           <h3 class="location-point-title">GoodService на Ерёменко</h3>
           <div class="location-details-list">
             <div class="loc-item">
-              <img src="assets/icons/apple-pin.webp" alt="Адрес" class="loc-apple-emoji" width="26" height="26" loading="lazy">
+              <img src="assets/icons/apple-pin.webp" alt="Адрес" class="loc-apple-emoji" width="26" height="26">
               <div class="loc-item-text">
                 <div class="loc-item-title">г. Ростов-на-Дону, ул. Ерёменко, 97/29</div>
                 <div class="loc-item-subtitle">мкр. Левенцовский (вход рядом с Invitro)</div>
               </div>
             </div>
             <div class="loc-item">
-              <img src="assets/icons/apple-clock.webp" alt="График работы" class="loc-apple-emoji" width="26" height="26" loading="lazy">
+              <img src="assets/icons/apple-clock.webp" alt="График работы" class="loc-apple-emoji" width="26" height="26">
               <div class="loc-item-text">
                 <div class="loc-item-title">График работы:</div>
                 <div class="loc-schedule-table">

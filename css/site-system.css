@@ -1361,7 +1361,7 @@ body {
 /* Акции из отдельной таблицы */
 .offers-section { position:relative; z-index:5; padding:16px 0 48px; }
 .offers-section[hidden] { display:none; }
-.offers-heading { margin-bottom:20px; }
+.offers-heading { margin-bottom:20px; text-align:center; }
 .offers-heading .section-title-large { margin-top:4px; }
 .offers-grid { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:20px; }
 .offer-card {
